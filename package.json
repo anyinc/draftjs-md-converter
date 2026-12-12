@@ -16,8 +16,7 @@
     "test-brk": "$(npm bin)/mocha --debug-brk",
     "compile": "rm -rf dist && mkdir dist && node build.js",
     "prepublish": "npm run compile",
-    "precommit": "lint-staged",
-    "deploy-demo": "cd demo && yarn build && gh-pages -d build"
+    "precommit": "lint-staged"
   },
   "lint-staged": {
     "*.js": [
